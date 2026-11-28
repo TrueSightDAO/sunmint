@@ -6,7 +6,7 @@
     "plots_with_media": 16,
     "unattributed": 432
   },
-  "generated_at": "2026-11-27T23:39:04Z",
+  "generated_at": "2026-11-28T21:44:46Z",
   "plots": {
     "B-06-108": {
       "counts": {
@@ -11897,7 +11897,7 @@
       "sitio-torres-pacaja-para": "2026-09-10"
     },
     "manifests_repo": "TrueSightDAO/farm_media_manifests",
-    "plots_index_sha256": "b8a41fddacd86e5360f724082067b8172ebeb16f163fc698f1e2cbc3a62a8987"
+    "plots_index_sha256": "1a110f289f44cb50feffc3747b6e4a1769d902ab851a49d1f2e931992c194cd2"
   },
   "unattributed": {
     "cepotx-office-altamira": [
