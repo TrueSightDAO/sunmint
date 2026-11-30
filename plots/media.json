@@ -6,7 +6,7 @@
     "plots_with_media": 16,
     "unattributed": 654
   },
-  "generated_at": "2026-11-30T01:26:07Z",
+  "generated_at": "2026-11-30T23:34:03Z",
   "plots": {
     "B-06-108": {
       "counts": {
@@ -26,7 +26,7 @@
           "sha256": "d828f8607e99923f43a6ea0b116227afc00c6742c11e758812d70312f0b49f4e",
           "thumbnail": "https://img.youtube.com/vi/wTXm1-bcoc0/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4836.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4836_t1.113.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -38,7 +38,7 @@
           "sha256": "a952221843ae458bb9172e83ba0b44ebe92bbc9894852af22c5b867e505af8e1",
           "thumbnail": "https://img.youtube.com/vi/FDmHyqBKXfE/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4837.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4837_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -50,7 +50,7 @@
           "sha256": "a6d3b7a3493b767029f509dff6b2176af704301aa7c882a0070442622916de9a",
           "thumbnail": "https://img.youtube.com/vi/Qkcuc_zk694/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4838.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4838_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -62,7 +62,7 @@
           "sha256": "133e131fe51855c10a2e8dce5c8468949c0f194091d551daaf2cd4dfc7f1f72a",
           "thumbnail": "https://img.youtube.com/vi/O2NJB6D69-o/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4839.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4839_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -74,7 +74,7 @@
           "sha256": "6fecb271bdcf523041422a7aa82eb7e5dbfc89a628bd87fbbee915634d5cb21c",
           "thumbnail": "https://img.youtube.com/vi/uf_R6OjFa20/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4840.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4840_t1.387.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -86,7 +86,7 @@
           "sha256": "5c7b6af52d1a4dd91c569ff87a05e5e39a45612598af814d28baefdfc40e6dd7",
           "thumbnail": "https://img.youtube.com/vi/ZgP3YIwIMO0/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4841.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4841_t0.912.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -98,7 +98,7 @@
           "sha256": "88a343d824297ff675d95dbb75e2d90e4b0b8801e0e307c17aebd09978c521ec",
           "thumbnail": "https://img.youtube.com/vi/lNC_hrftETE/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4842.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4842_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -110,7 +110,7 @@
           "sha256": "302228db03c41e573fa222be8bb25463409bc0664e2610cf42102160994e5ad8",
           "thumbnail": "https://img.youtube.com/vi/dPMWm_7-0JY/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4850.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4850_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -122,7 +122,7 @@
           "sha256": "152733b5062219b822eb84c06b6a61a7db19d8f89cea5030f0af3767d111937b",
           "thumbnail": "https://img.youtube.com/vi/YESO7rAJNiw/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4853.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4853_t1.746.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -134,7 +134,7 @@
           "sha256": "77b6674dbc0ca245fbf9981b995eedb7ac30d6ee3616708354de565be34f4ef9",
           "thumbnail": "https://img.youtube.com/vi/85cvAN1nIzY/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4854.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4854_t1.767.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -146,7 +146,7 @@
           "sha256": "87d52b270badfa46e5715d0bdbcb41c7ed8f0f4be519c18144cb6cd17c211868",
           "thumbnail": "https://img.youtube.com/vi/HtnEROS6TLo/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4855.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4855_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -158,7 +158,7 @@
           "sha256": "8790db398227dd385c073c520b26277974a3952bb1e945a795266fcf9934ae33",
           "thumbnail": "https://img.youtube.com/vi/uAWb2evvPOo/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4856.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4856_t1.988.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -170,7 +170,7 @@
           "sha256": "b8287f112942c2dfab11f9b72260b7dbc17767a917f1f34316adf4a2a2b226fd",
           "thumbnail": "https://img.youtube.com/vi/wT1JlMjuh8Y/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4860.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4860_t0.925.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -182,7 +182,7 @@
           "sha256": "75739857998c7f474420adfb04dbce39ecbf7ac4833840f4cfa9eb875bdab0b2",
           "thumbnail": "https://img.youtube.com/vi/M2NRqnjizyI/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4861.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4861_t0.638.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -194,7 +194,7 @@
           "sha256": "b237614ef042a5a097e2cd9b62bb25e916b702593437befb5aba6689cab4d47c",
           "thumbnail": "https://img.youtube.com/vi/QMzbRFmSPV0/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4862.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4862_t0.654.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -206,7 +206,7 @@
           "sha256": "9bacaf64ca17cbec80e858ddd71dbf060505036f34b228239991a40bd603c550",
           "thumbnail": "https://img.youtube.com/vi/cf9gE6lUQbE/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4863.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4863_t3.738.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -218,7 +218,7 @@
           "sha256": "6c600dd84f521f25e6fdc0ae04322288e5c04c5d742e562dde511eb14a5e0185",
           "thumbnail": "https://img.youtube.com/vi/KV_rmEKk6Wk/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4864.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4864_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -230,7 +230,7 @@
           "sha256": "0e0fad6022cd1faaef295c51a35ed20516d2e9584e39f6bc1d2ca88035659d1d",
           "thumbnail": "https://img.youtube.com/vi/2ztK1FzfXCA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4865.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4865_t0.612.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -242,7 +242,7 @@
           "sha256": "1481994308845c0b2a2950495328556fe65ee872b360d1de79cddac377903b14",
           "thumbnail": "https://img.youtube.com/vi/Th7O-qJsEPI/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4869.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4869_t0.767.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -254,7 +254,7 @@
           "sha256": "93372dcca661d213ef1c4245314759b816946838d471afb3524c00f351e23480",
           "thumbnail": "https://img.youtube.com/vi/xBeMtmIYGkY/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4870.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4870_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -266,7 +266,7 @@
           "sha256": "90fb10e9cffcb22fedfdc56d657d5c1b57e88155d40bcad0d423e6920b2c73f3",
           "thumbnail": "https://img.youtube.com/vi/MQVKORqzAvo/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4871.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4871_t3.096.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -278,7 +278,7 @@
           "sha256": "5117e07c41739b4a0b8b8a6c0f076d5436a04a3646f63618d6e5de0984ff6871",
           "thumbnail": "https://img.youtube.com/vi/wheQdAZmcnE/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4872.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4872_t0.842.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -290,7 +290,7 @@
           "sha256": "58d593c7e9d46aff65d180207d03794c81582472507dc44906ba41110a7d8927",
           "thumbnail": "https://img.youtube.com/vi/cee9OfpKMcM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4873.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4873_t4.067.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -302,7 +302,7 @@
           "sha256": "39dda6ff0227c74601ad59b3bbda70cbf418933d07f71363e9d639cd7f8f73cd",
           "thumbnail": "https://img.youtube.com/vi/QCb1wNM6Va8/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4874.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4874_t1.342.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -314,7 +314,7 @@
           "sha256": "1ca0bb8ebbabef96b2bc97967119d2d80bf06ed4a77fcf332e8d54b71219c4b4",
           "thumbnail": "https://img.youtube.com/vi/9hatXnSjZkk/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4875.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4875_t1.012.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -326,7 +326,7 @@
           "sha256": "d814edf5bef1999966863d9192a8a82399b8fa2f7025f9ee4e7793580ab56ad3",
           "thumbnail": "https://img.youtube.com/vi/gVDO0uTK8js/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4876.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4876_t0.742.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -338,7 +338,7 @@
           "sha256": "f9a364dcc37cc5b78b843bf7b37bae0c314c02c2b5828af4596e258553b691b6",
           "thumbnail": "https://img.youtube.com/vi/t4i4d_ZPV4U/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4877.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4877_t2.371.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -350,7 +350,7 @@
           "sha256": "5bdca7652922ab9654e78a74dee8c57f66682d5a202c1660c52bb56005e39e0d",
           "thumbnail": "https://img.youtube.com/vi/3fkU_tRW7VE/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4878.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4878_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -362,7 +362,7 @@
           "sha256": "496656595f08a66e46038a36bb8458474fad15cbf9886eba6f7100ee708cae40",
           "thumbnail": "https://img.youtube.com/vi/c8IMlnK61Nw/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4879.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4879_t0.554.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -374,7 +374,7 @@
           "sha256": "e6854506ebf1bcb00f56eb630661652db76c783710f9156d84b86a9c3c23fdb1",
           "thumbnail": "https://img.youtube.com/vi/Soc7IVYLcL4/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4881.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4881_t0.758.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -386,7 +386,7 @@
           "sha256": "7b0ba1dfe4660464b3dfc2d9a58dc0d61eaa0a87cc3da0a687a0e2f96737deb0",
           "thumbnail": "https://img.youtube.com/vi/sM9C5ipPKfA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4882.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4882_t0.662.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -398,7 +398,7 @@
           "sha256": "c797f5533d5a5b07a0e12c0022082dcf4b6beffe69a9733605bbd6c352fd9df2",
           "thumbnail": "https://img.youtube.com/vi/OqNhhaYXD4o/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4883.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4883_t1.200.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -410,7 +410,7 @@
           "sha256": "9c8d2059837918d04e7d62425d1bccf25b283b66f0e7787182624401091d91f3",
           "thumbnail": "https://img.youtube.com/vi/X85Ww6J43gM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4884.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4884_t2.742.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -422,7 +422,7 @@
           "sha256": "85b4f704ee110294c69afc09a7c9de962c7564815d52c3b0e379b099e4f03416",
           "thumbnail": "https://img.youtube.com/vi/oywe77u0ZOM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4887.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4887_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -434,7 +434,7 @@
           "sha256": "df74f3f03814b2702b08f99820ddf9f103ada17b07006a6ce46acbef7696e9d8",
           "thumbnail": "https://img.youtube.com/vi/QPr_fMl5SSk/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4888.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4888_t9.750.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -446,7 +446,7 @@
           "sha256": "246a2db14b187271d73407e96d4e262209af48310f380849e8fcef3a83c2ce61",
           "thumbnail": "https://img.youtube.com/vi/4-V8WgJylbM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4889.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4889_t13.692.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -457,8 +457,8 @@
           "ref": "IMG_4892.MOV",
           "sha256": "8c243eeac5f4408e1a23c8e461c1ea820670cbd0c6ae1473b8f9b4266c124650",
           "thumbnail": "https://img.youtube.com/vi/DpV8bYUK3Bk/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4892.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4892_t0.838.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -469,8 +469,8 @@
           "ref": "IMG_4893.MOV",
           "sha256": "b28fdef83a9036292015aa86705b18622b9c31146678f58d39955144688f2e7a",
           "thumbnail": "https://img.youtube.com/vi/6kaUjLn4BrA/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4893.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4893_t0.533.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -481,8 +481,8 @@
           "ref": "IMG_4894.MOV",
           "sha256": "fdef2c30400fe82f24bade875686c73e4cca679e9181a40da23ed5778ae7f640",
           "thumbnail": "https://img.youtube.com/vi/OvkpStB5-B0/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4894.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4894_t9.933.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -493,8 +493,8 @@
           "ref": "IMG_4895.MOV",
           "sha256": "72da2dd599179de8c67ce1db29acb48912dcae07abf71b206542d74104ee150e",
           "thumbnail": "https://img.youtube.com/vi/h8GaTDvVHe0/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4895.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4895_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -505,8 +505,8 @@
           "ref": "IMG_4896.MOV",
           "sha256": "ea77df4e73564c285c36d0141d04839330b99dc389972cb69aaf0763563900c8",
           "thumbnail": "https://img.youtube.com/vi/mQRMLU0jr-Y/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4896.MOV"
+          "transcript_status": "no_speech",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4896_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -517,8 +517,8 @@
           "ref": "IMG_4897.MOV",
           "sha256": "c4f1d59e474fdac6fbad37dada4fbbe4d5daf469817a41dfdde40fc219c2a50d",
           "thumbnail": "https://img.youtube.com/vi/-tlzUxgLeN0/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4897.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4897_t3.504.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -529,8 +529,8 @@
           "ref": "IMG_4898.MOV",
           "sha256": "e2fdec8489041657ff93bfad60dbbf73d1f5a1f7271faa4bfd8c682a9cdd215e",
           "thumbnail": "https://img.youtube.com/vi/vjOPxZBxCf4/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4898.MOV"
+          "transcript_status": "no_speech",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4898_t2.708.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -541,8 +541,8 @@
           "ref": "IMG_4899.MOV",
           "sha256": "d2cb6ab9d1f173d3ff5fe320db473530f647b3df079cf30e408cc2a011fd795d",
           "thumbnail": "https://img.youtube.com/vi/wYvk21RtfkE/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4899.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4899_t1.213.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -553,8 +553,8 @@
           "ref": "IMG_4900.MOV",
           "sha256": "b9a44cf2d494da799d4adcbb104092fb339ecc5a1e0f49ceea22440307d61b52",
           "thumbnail": "https://img.youtube.com/vi/66DVYdRMOjk/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4900.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4900_t1.408.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -565,8 +565,8 @@
           "ref": "IMG_4909.MOV",
           "sha256": "39e15244b222ad6c9320943fb46603fadaf1c12f4b3705fcbab7e07beaebd3f9",
           "thumbnail": "https://img.youtube.com/vi/AHWPj5exz_A/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4909.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4909_t5.046.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -577,8 +577,8 @@
           "ref": "IMG_4910.MOV",
           "sha256": "b4fc0e4f96a77789934878f5913529c1d7db300522b402fe935a769c33b78253",
           "thumbnail": "https://img.youtube.com/vi/TifEW-AV2Ds/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4910.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4910_t2.025.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -589,8 +589,8 @@
           "ref": "IMG_4914.MOV",
           "sha256": "b729ff136c8b123b7ba51fbdbbf41886a1bae9400a1c0911a1c47570385973d8",
           "thumbnail": "https://img.youtube.com/vi/XONK6Bff_KU/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4914.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4914_t1.588.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -601,8 +601,8 @@
           "ref": "IMG_4917.MOV",
           "sha256": "1a58dc92f9b8a9091b175a706be01a43ba42c0e4d7fbdb703785ef3a769182fb",
           "thumbnail": "https://img.youtube.com/vi/5IhQAbmT8rc/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4917.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4917_t0.608.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -613,8 +613,8 @@
           "ref": "IMG_4919.MOV",
           "sha256": "b35fff5044810cc9f89a8368792bf9db5c90f864b0949986a295f92ed4307e26",
           "thumbnail": "https://img.youtube.com/vi/4PtVRlSgLBA/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4919.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4919_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -625,8 +625,8 @@
           "ref": "IMG_4920.MOV",
           "sha256": "6ebbd57cc42214ee65c5b4140176ee6115f863e20f77d092031563319dac7bd0",
           "thumbnail": "https://img.youtube.com/vi/6PvDo6T4ZEw/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4920.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4920_t0.612.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -637,8 +637,8 @@
           "ref": "IMG_4921.MOV",
           "sha256": "69b1c16b0738caa75c95bfc6d29b728b50c09c90cc8e4123e15a7ba364d166fe",
           "thumbnail": "https://img.youtube.com/vi/yso_gElhcZ4/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4921.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4921_t0.642.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -649,8 +649,8 @@
           "ref": "IMG_4922.MOV",
           "sha256": "d0be1258a14a8e7ce0d172e1d404ff8b2ea346c9c4c977c3be144607186ff193",
           "thumbnail": "https://img.youtube.com/vi/uInq_zC3Z2c/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4922.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4922_t3.658.jpg"
         }
       ],
       "name": "Fazenda Cleide Plot 1 (working areas)",
@@ -710,8 +710,8 @@
           "ref": "IMG_9562.MOV",
           "sha256": "b2f4cc26e046e5e5e0fed15d2047a2be14b7566770c08903f446d9f077ad2076",
           "thumbnail": "https://img.youtube.com/vi/4tlF1e0qfHU/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9562.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9562_t1.278.jpg"
         },
         {
           "attribution": "manifest-plot-id",
@@ -722,8 +722,8 @@
           "ref": "IMG_9569.MOV",
           "sha256": "8b9ee2173266a23059e70aa4f047a69353007ecb0cc2979775a21c64ac50f999",
           "thumbnail": "https://img.youtube.com/vi/8y6NMD7ppug/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9569.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9569_t1.004.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -734,8 +734,8 @@
           "ref": "IMG_9570.MOV",
           "sha256": "4acba936b30b49cde78fcee6ed65f16d1823002cd9add77fb25b59c4c5642446",
           "thumbnail": "https://img.youtube.com/vi/cwHIeKtVfiY/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9570.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9570_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -746,8 +746,8 @@
           "ref": "IMG_9571.MOV",
           "sha256": "38d4c355ecc75e02cf96dca5dc0276f44740ce4c92b71b6f2fbd33a92a6bef6e",
           "thumbnail": "https://img.youtube.com/vi/o9iBYEGybZ4/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9571.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9571_t2.533.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -758,8 +758,8 @@
           "ref": "IMG_9572.MOV",
           "sha256": "9a65cf6be1247c9af1cb9ffc124a410f8d3eed60b7d2109cd5afca6055fd2b0e",
           "thumbnail": "https://img.youtube.com/vi/TRHM5Mv6S8Y/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9572.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9572_t0.500.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -770,8 +770,8 @@
           "ref": "IMG_9577.MOV",
           "sha256": "d76b129a1aef4ff538128d732782b7c4588b18dbdc05427c51ef36b5e55446dc",
           "thumbnail": "https://img.youtube.com/vi/VgIzCo3Fo30/hqdefault.jpg",
-          "transcript_status": null,
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9577.MOV"
+          "transcript_status": "done",
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9577_t0.615.jpg"
         },
         {
           "attribution": "point-in-polygon",
@@ -782,7 +782,7 @@
           "ref": "IMG_9578.MOV",
           "sha256": "5da92e978243a12ca617ac6754dc39496bdd7a2d847f9c2dfdcecbf985fcd576",
           "thumbnail": "https://img.youtube.com/vi/JhT6G6_fbxo/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9578.MOV"
         },
         {
@@ -794,7 +794,7 @@
           "ref": "IMG_9583.MOV",
           "sha256": "3b74a2fd2e8c4b4b0b65134d8599ff96c4a1ec64a4a623c4826217cfca8ae5d9",
           "thumbnail": "https://img.youtube.com/vi/N9wc6E78GHI/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9583.MOV"
         },
         {
@@ -806,7 +806,7 @@
           "ref": "IMG_9587.MOV",
           "sha256": "07aa4c7a4a28ff78128a67e0428df3b886aa4e6501c1a4b11ef1c6e891e59c00",
           "thumbnail": "https://img.youtube.com/vi/vvgOgDWVR04/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9587.MOV"
         },
         {
@@ -818,7 +818,7 @@
           "ref": "IMG_9590.MOV",
           "sha256": "11cb1eb6eef08bfbaaeaf22b39e8ad36433724cc8005b1526ccf1a727500f776",
           "thumbnail": "https://img.youtube.com/vi/wh6iby67hNw/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9590.MOV"
         },
         {
@@ -830,7 +830,7 @@
           "ref": "IMG_9591.MOV",
           "sha256": "583cae3aedcb3f7b82bddea5630d6c66f00b7d999ac204557954367b27fa6a4e",
           "thumbnail": "https://img.youtube.com/vi/vobt8mGBhUc/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9591.MOV"
         },
         {
@@ -842,7 +842,7 @@
           "ref": "IMG_9592.MOV",
           "sha256": "994dd1e0e75985668e8ccc83e919afa8387c4507f4bab5a4de4eced8f76581d7",
           "thumbnail": "https://img.youtube.com/vi/iwBS0V67r2s/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9592.MOV"
         },
         {
@@ -854,7 +854,7 @@
           "ref": "IMG_9609.MOV",
           "sha256": "cf3c6075d90514c6ef246c99e8fc7465c873886c7820d994f7ee6148b09934a5",
           "thumbnail": "https://img.youtube.com/vi/u_92mWA-dUE/hqdefault.jpg",
-          "transcript_status": null,
+          "transcript_status": "done",
           "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9609.MOV"
         },
         {
@@ -5299,7 +5299,7 @@
           "sha256": "793ef7da2f35dd96656f1fd3ff6729890d1419c4281dabb59468ad38d4769297",
           "thumbnail": "https://img.youtube.com/vi/tBwb-lY0avY/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9493.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9493_t4.037.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5323,7 +5323,7 @@
           "sha256": "69a18a5c0eaa0c842bdd612ed465c78633d19c5cc492a1b2f69faeff922afef9",
           "thumbnail": "https://img.youtube.com/vi/R-UAgsRw328/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9495.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9495_t0.563.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5335,7 +5335,7 @@
           "sha256": "9ed6a326a8dd006c6ccd42f8d3bbeaa5dea90e806693e4bf1b9a416b465c8549",
           "thumbnail": "https://img.youtube.com/vi/VnjaKiA5xlM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9496.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9496_t0.801.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5347,7 +5347,7 @@
           "sha256": "fef2f808d33284b729d87f486cbc70e8d1dd01c567c93d810059206ab1d5f90c",
           "thumbnail": "https://img.youtube.com/vi/zZcz_a_hsOA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9497.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9497_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5359,7 +5359,7 @@
           "sha256": "9d069f339e461cf9af3b34fe5e080e8a82fbcecab6ec902fdfcead38b264cbc2",
           "thumbnail": "https://img.youtube.com/vi/QaMAjKSp6UI/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9498.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9498_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5395,7 +5395,7 @@
           "sha256": "c88f73e1ed9b0e52c2d414b7bcf4fb763d66382b9678624793683cc3d89d5f2a",
           "thumbnail": "https://img.youtube.com/vi/XGUD9-Czxrg/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9501.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9501_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5419,7 +5419,7 @@
           "sha256": "cb7702e4ade12e931209ef072c5a6d628c2c1655002bcace74d2d843e22a074c",
           "thumbnail": "https://img.youtube.com/vi/w5sHEoWkE8k/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9503.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9503_t1.205.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5479,7 +5479,7 @@
           "sha256": "49a2dbec34c3f9ba376a8291d63dffb42d8fe20c0cec11fe658a28dc17927e3c",
           "thumbnail": "https://img.youtube.com/vi/aEsQPY4ghV8/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9508.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9508_t2.198.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5491,7 +5491,7 @@
           "sha256": "74d162ea618cda0082a02b12c7f3b24e73d9318c507cd3ed9b3a4c7ed67b7ed2",
           "thumbnail": "https://img.youtube.com/vi/orQ-QmWD6BY/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9509.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9509_t0.167.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5527,7 +5527,7 @@
           "sha256": "51e8f566023bb69634f292801f1ec8eb756e27d4feb84ab6c35b96d70fd01a31",
           "thumbnail": "https://img.youtube.com/vi/s68bUb4NzJ4/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9512.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9512_t1.484.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5539,7 +5539,7 @@
           "sha256": "288681c622e6d6a7fedc3e58e44eec7dd9a16006e70f4b629de14d05d4f54444",
           "thumbnail": "https://img.youtube.com/vi/NB2r9gyMb4Q/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9513.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9513_t1.376.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5551,7 +5551,7 @@
           "sha256": "6e1498d24a5e952d112d54bb361ffe5051de4a7be3fda3a448c6b4b5221e8039",
           "thumbnail": "https://img.youtube.com/vi/xKDr_2MAK_g/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9514.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9514_t1.743.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5599,7 +5599,7 @@
           "sha256": "b67ffdbbca4db0b8e26634d912bc41da2849a008b4c4225fd8f83bd02dcb8cd2",
           "thumbnail": "https://img.youtube.com/vi/QPt93CXhvMU/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9524.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9524_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5611,7 +5611,7 @@
           "sha256": "87c630a77470d6360a8948311f3ce662a48936b4501de603a5e4162adbc62431",
           "thumbnail": "https://img.youtube.com/vi/YCnphzAO3wA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9528.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9528_t1.557.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5623,7 +5623,7 @@
           "sha256": "17d11d9ed1bf7df017c95fe4bbab424376eab0f3d6744e960ad54be73f385ad8",
           "thumbnail": "https://img.youtube.com/vi/Aet59voqC98/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9531.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9531_t1.003.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5635,7 +5635,7 @@
           "sha256": "5fb3834a8872680802697b0b28329748f45eba65a0d32b21e089f1604c126abe",
           "thumbnail": "https://img.youtube.com/vi/r9QzD8YXHcA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9532.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9532_t1.472.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5647,7 +5647,7 @@
           "sha256": "154588b9d196ea8e1bf1d589d270b8ff428ee1ee0543691282c082a6d828a148",
           "thumbnail": "https://img.youtube.com/vi/A507SJm6LjA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9533.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9533_t1.393.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5659,7 +5659,7 @@
           "sha256": "dd7f9925c37ce5a2fa06052b650ea68eb647bf50e2e0b8fd61eb7b10e7e10dc5",
           "thumbnail": "https://img.youtube.com/vi/8W98d8r3O2k/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9534.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9534_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5671,7 +5671,7 @@
           "sha256": "a7cc1818a0f3af193c518d80143b05eade1692c5c031d33a986627b110fdede3",
           "thumbnail": "https://img.youtube.com/vi/66YaR_gmPXs/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9535.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9535_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5695,7 +5695,7 @@
           "sha256": "6383209d6390f73d63f239d0f8e9e123fb46e16c35e96f411083c8bd3ee056fe",
           "thumbnail": "https://img.youtube.com/vi/O7lX6tCbDKo/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9537.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9537_t1.419.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5707,7 +5707,7 @@
           "sha256": "f573d966dd8f864ddb4584ab94361b9877e4e2643e90f7c7ed2094297532d1a4",
           "thumbnail": "https://img.youtube.com/vi/9hkFmhK9HtQ/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9538.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9538_t1.237.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5719,7 +5719,7 @@
           "sha256": "70b7ec1d4b6e9f7d09f153a7cc42313adede1c7b569c97cc6ca9cfd347bfc035",
           "thumbnail": "https://img.youtube.com/vi/ppoCjII2biM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9539.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9539_t1.289.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5731,7 +5731,7 @@
           "sha256": "bfa4e29630966e62e07b74e055b0bf29b6e5e5bafb11a456e378847e6715bbfa",
           "thumbnail": "https://img.youtube.com/vi/2zLf74yrE1g/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9541.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9541_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5743,7 +5743,7 @@
           "sha256": "0260f675c6c7143237a0c80dd8eeec9bd21d0d30ae69c3004d7b93fac052291b",
           "thumbnail": "https://img.youtube.com/vi/5r2wMzY5tyg/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9542.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9542_t2.581.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5755,7 +5755,7 @@
           "sha256": "cb7558e1c85861df608df57ff4798b5788de28a5e9d32624c1cb4752ed8174e5",
           "thumbnail": "https://img.youtube.com/vi/84limG_TUI4/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9543.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9543_t1.194.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5767,7 +5767,7 @@
           "sha256": "368eb5249c9051e9250dde6c7e7d8addf2c6a40cc565a87167140115f93c413f",
           "thumbnail": "https://img.youtube.com/vi/8mhxDam_PzM/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9544.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9544_t0.524.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5779,7 +5779,7 @@
           "sha256": "0ab9b3409c23e97b385b4396d8d9a2f2323fc125329c720fd09fa2720443a6f6",
           "thumbnail": "https://img.youtube.com/vi/6lbVS8QHsJs/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9545.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9545_t3.266.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5791,7 +5791,7 @@
           "sha256": "638a3174862250702f106029e4a6fb460c8e168f815d553c9581cd90a41a8e0b",
           "thumbnail": "https://img.youtube.com/vi/258c8N4YevI/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9546.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9546_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5803,7 +5803,7 @@
           "sha256": "3b6346f964d843cf226c283875296c2c2ba7996d654a417617ea38b3d1217149",
           "thumbnail": "https://img.youtube.com/vi/lIWvD5x5jMY/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9547.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9547_t0.697.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5827,7 +5827,7 @@
           "sha256": "11cf7e049cfc5b66f0baf6b9118ec301c15bca140ced472eab5b0e18cdb6f569",
           "thumbnail": "https://img.youtube.com/vi/Jqp5PMCCy60/hqdefault.jpg",
           "transcript_status": "no_speech",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9549.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9549_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5839,7 +5839,7 @@
           "sha256": "793356326c2bcc065a1ab381fbc98ea928c534c06af2f726fc56fd927df4b3f4",
           "thumbnail": "https://img.youtube.com/vi/efPtmMXx1hc/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9550.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9550_t0.500.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5851,7 +5851,7 @@
           "sha256": "6ba278c9bbd64b1c48c14324d7c22cb8ba0ba2d8230a0b7d0413da85a8e11683",
           "thumbnail": "https://img.youtube.com/vi/w5Qvev7W2XU/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9555.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9555_t1.389.jpg"
         },
         {
           "attribution": "plot_id",
@@ -5863,7 +5863,7 @@
           "sha256": "58e266d1b8a96be42cdf648662563f7c6aa93855e9febce34314215b9e059361",
           "thumbnail": "https://img.youtube.com/vi/6TWK1uKk6qA/hqdefault.jpg",
           "transcript_status": "done",
-          "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9556.MOV"
+          "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cacau-na-veia-pacaje/frames/IMG_9556_t1.102.jpg"
         },
         {
           "attribution": "plot_id",
@@ -11898,7 +11898,7 @@
       "vivi-jesus-do-deus-itacare": "2026-11-29"
     },
     "manifests_repo": "TrueSightDAO/farm_media_manifests",
-    "plots_index_sha256": "9017fa5b697a2a24ee47b7c15b1e2bfd55bde8389e0250ba14547e620d35e94b"
+    "plots_index_sha256": "df5a2fff8fb2b94c8e2bf1f5ca164501a66f1c3c306d402a18237f908facaaab"
   },
   "unattributed": {
     "cepotx-office-altamira": [
@@ -12298,7 +12298,7 @@
         "sha256": "33a2494c0dc00b7f290d2e390fabaaa479d3da9f37db1bda39238de0ff7c37d2",
         "thumbnail": "https://img.youtube.com/vi/NGQ9BP97_t4/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4832.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4832_t2.742.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12310,7 +12310,7 @@
         "sha256": "24a419852a08a1590860f004e3416c5c57cf482ce7628c54092718fcbfd9cd65",
         "thumbnail": "https://img.youtube.com/vi/qmONEO7gjkM/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4833.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4833_t0.500.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12322,7 +12322,7 @@
         "sha256": "173e857bf537951ede49cfcead79bcf61acbf1643ff9ff4d2c4dbcc6bbd35937",
         "thumbnail": "https://img.youtube.com/vi/_O--VctSMzo/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4834.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4834_t0.500.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12334,7 +12334,7 @@
         "sha256": "d32e39b52f9e58948e65b004faf2a4e3f23d81f6322ad53496aa2a64cc0a213d",
         "thumbnail": "https://img.youtube.com/vi/eND8SsYvGp4/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4835.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4835_t0.771.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12346,7 +12346,7 @@
         "sha256": "62a80029b4051967812a5acc9a8134c0c5190b53936d99456e95fa36ecc57e1d",
         "thumbnail": "https://img.youtube.com/vi/dRSbsdTTKQw/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4843.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4843_t2.375.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12358,7 +12358,7 @@
         "sha256": "e9c18e92fb6608cfeb3cb11f9b30ca7d715226f4e2d01586034425eefd6aa370",
         "thumbnail": "https://img.youtube.com/vi/gfFtg4uI3WA/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4844.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4844_t0.500.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12370,7 +12370,7 @@
         "sha256": "7f9a808c29b6af2f8bd4ca0f34fc3e84c0f384509b5ed6f846ac3907acb3f47c",
         "thumbnail": "https://img.youtube.com/vi/YCLSdNek-EA/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4845.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4845_t3.908.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12382,7 +12382,7 @@
         "sha256": "f78b5b735aec20f72f2a7e3d9708e74a7e42b0d89ab89b532d2b6fb616b18f9d",
         "thumbnail": "https://img.youtube.com/vi/nOpkgYdwLqg/hqdefault.jpg",
         "transcript_status": "no_speech",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4846.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4846_t0.588.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12394,7 +12394,7 @@
         "sha256": "42290012ba209e20f973a931ff9416d182c8c20bcfe5573c198e194e2fe42d02",
         "thumbnail": "https://img.youtube.com/vi/2rSuzryCKKY/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4848.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4848_t0.592.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12406,7 +12406,7 @@
         "sha256": "0838d44347ac0b6d84dd7038c1c6bb1ff449b11711b3cca958908d505a753161",
         "thumbnail": "https://img.youtube.com/vi/N6erLKpzTYU/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4851.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4851_t0.500.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12418,7 +12418,7 @@
         "sha256": "170827b8a16b4521c92f4ad7ff0f801678c1f26c00fec225bb47adf8a2579519",
         "thumbnail": "https://img.youtube.com/vi/o6_h4RE1vYY/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4852.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4852_t0.700.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12430,7 +12430,7 @@
         "sha256": "cbe01512a664f02c0f32ef84e8b7622bd5e138905bd3d836b6f5043de4bd862f",
         "thumbnail": "https://img.youtube.com/vi/uhjGv972glw/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4880.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4880_t0.633.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12442,7 +12442,7 @@
         "sha256": "5f994d3f2b61975472ff6675f6aef88774ce0bad0b634ac83ba11eda9b7b684e",
         "thumbnail": "https://img.youtube.com/vi/TWijpy5kcOw/hqdefault.jpg",
         "transcript_status": "done",
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4885.MOV"
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4885_t3.846.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12453,8 +12453,8 @@
         "ref": "IMG_4890.MOV",
         "sha256": "fdf4ac812485459b32c61b2ae90384e3785adf5e39ae97cae06d05ae62fa0d23",
         "thumbnail": "https://img.youtube.com/vi/KHOziTBguAU/hqdefault.jpg",
-        "transcript_status": null,
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4890.MOV"
+        "transcript_status": "done",
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4890_t3.771.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12465,8 +12465,8 @@
         "ref": "IMG_4902.MOV",
         "sha256": "2fc36051b4f242b4979e555be4b67bf088129642e9c9446b18a21c04512fe22d",
         "thumbnail": "https://img.youtube.com/vi/9hpw9nobbLM/hqdefault.jpg",
-        "transcript_status": null,
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4902.MOV"
+        "transcript_status": "done",
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4902_t5.650.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12477,8 +12477,8 @@
         "ref": "IMG_4916.MOV",
         "sha256": "ff6ea560997a292939f34ab3f50e34b1c5ee3e06090ec2477b80cc57ff20713e",
         "thumbnail": "https://img.youtube.com/vi/XxIwutVtbsw/hqdefault.jpg",
-        "transcript_status": null,
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4916.MOV"
+        "transcript_status": "done",
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4916_t1.542.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12489,8 +12489,8 @@
         "ref": "IMG_4918.MOV",
         "sha256": "5ce700c6f96d787784c8c594602b5eb26946167dcdcad9d3234f2d5182c4a6a8",
         "thumbnail": "https://img.youtube.com/vi/Qm3zpdJyImc/hqdefault.jpg",
-        "transcript_status": null,
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4918.MOV"
+        "transcript_status": "done",
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4918_t0.821.jpg"
       },
       {
         "attribution": "unattributed",
@@ -12501,8 +12501,8 @@
         "ref": "IMG_4924.MOV",
         "sha256": "c6f1379cbd986b05e00e0452a42b6f3a6cdfb634ebe61208b34e7955b02c09ce",
         "thumbnail": "https://img.youtube.com/vi/vBPBZ6oUlfc/hqdefault.jpg",
-        "transcript_status": null,
-        "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cleide/IMG_4924.MOV"
+        "transcript_status": "done",
+        "url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cleide/frames/IMG_4924_t3.796.jpg"
       }
     ],
     "crf-anapu-para": [
