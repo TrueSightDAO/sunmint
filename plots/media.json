@@ -6,7 +6,7 @@
     "plots_with_media": 16,
     "unattributed": 834
   },
-  "generated_at": "2026-12-04T17:16:44Z",
+  "generated_at": "2026-12-05T07:47:37Z",
   "plots": {
     "B-06-108": {
       "counts": {
@@ -12286,7 +12286,7 @@
         "ref": "IMG_7854.HEIC",
         "sha256": "5888bf0fe5b275548c5c9cf463409e71f115894388433d98986e1ca096cf9743",
         "thumbnail": null,
-        "transcript_status": null,
+        "transcript_status": "missing",
         "url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sorting/IMG_7854.HEIC"
       }
     ],
