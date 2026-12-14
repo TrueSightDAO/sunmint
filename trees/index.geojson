@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-14T14:51:57.658599Z",
+  "generated_at": "2026-12-14T19:19:31.707656Z",
   "features": [
     {
       "type": "Feature",
@@ -14314,6 +14314,81 @@
         "pk_hash": "pk-qkejKJJW3IAD",
         "program": "crf-anapu",
         "request_txid": "IPsyYP44O2Q4jyjGULGjDYqoh8+/jxxirwwfPHkaPFkQoCIWeNgY5AHeiGmPHkQYbjpFLJJsQW8dqL+a1JIV7oGnlYRp7Yqn52J4Krbf7x3klCP4skynrHkEmZi/MrrNwhG6Ssvum58U2YZ1TsKCKKxUXrNdQN1/v4OLwyWGy7ls8w9dQv5PmaQ8pMt5/Q2iVJhiDeQbaaR3kDwG3kVzkACP3UqFVCNxkBrUg22xe0KjyrElQIMcNDA9djbe2olgnwKIDQWJSEgojADx+Co841R3iqknYNaPHTqaHFWtg32oq9r8QeCqboqotKl6StDdSrDSAdxELI4t9dcNtugWOg==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749707,
+          -3.5229184
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261214191817_089",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-10-23T11:46:46.751Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084646_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "p7nOyBz2Vlb46QIloQgHlj4cNVIG7hB2o2KmE4IHa44p5S4heSkyumfLoSjPYiixB+t5sOsTJLaD/g4uF7/8YTcEXErVE8jgFetuxjMoSYmtSf+YRkgYEPKXaJTK4Pd8XkO0W2anZhzTVHyzUxsMnnkDAgKvufu2YuUY8kxEDF3Q+Xg5gFJpl7KAxZFKGz9D4KWfWNoCvCpe5Cy+QlyQaCUFYMoxf8Jd8X6l1SHCE/Mv7ALxusO3Nehy4c7u+kZ852C2PFXKdVjU9ZGp4hbJ/G2iSF6I2JlVq6o06vd4hALT1TbBrJY8jqF9CqFGY+Sz8dxUZR8lUCLolBJtxE9Kzw==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749707,
+          -3.5229184
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261214191838_095",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-10-23T11:48:12.770Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084812_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "uaWOcdgUG5+ucm0vFS5+Pzk2bcm+DON5puGUJS15MV2++n7Hrcww2gd1WT2FLhADfuWmdMwZh4nVJhn5i1q2yb3EF9tnDbtRtDcYy3Bo8QxsBD9n3RT8t5coLPngmnax/qIE+BDigK/ITeAP8S39KjXZA788OZu0+6BhMU/PL9Usxg+rT0yoaHxXsSocmIEfm331/X44TuabqDq+qFgrHlGNWjxLDNjgOSeogc57TyY62FQSPEBvhqhYVGAneqJub7mGfvIsr/eQppmXDFEWgDwVCVmHJWtgWNgegvV1LRGujtKJZj7BA9Xu67HUmw8Z87J5sGxHAipzyo5/tzwGpw==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749707,
+          -3.5229184
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261214191844_097",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-10-23T11:48:19.222Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084819_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "lr1tvpBtumUgHCiu+RVChVjSFoDda8n5/fLC7XoB0SONIRGpFsIZLqePTyXwvq1jEakURpfOD8n1GwlHI1PSoEwi3Cn2hCwW+hYVrkexK9kXs0xBgHEyjCpCbICHauniINgstWiVd8z8PsIq5ksOG6HYbbnB30KghmDjcfl6Hu2OgJVQ6Sixe99+Xzq14gmDe/j60TaDq6BbAhSL8HdsNVlXIOs1X3LyG9Vf6sD92CwTdsVeGUi2vHD8Mfyw5gLjQ9YUei1V78N18hzymvYaufBoMYIOcxb+JhHQCo+sXG6IT+/IKca7cbFnz/6aWzN4bM8bZHvPspUoa9+VcyoREQ==",
         "plot_assoc": "inside",
         "plot_dist_m": 0.0,
         "nearest_plot_id": "SC-P1"
