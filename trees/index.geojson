@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-14T19:51:35.952113Z",
+  "generated_at": "2026-12-15T00:04:37.040296Z",
   "features": [
     {
       "type": "Feature",
@@ -249,7 +249,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-02T19:26:23-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree09.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024PAULO_20251011",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-JO8Ojv5JKf41",
         "program": "",
