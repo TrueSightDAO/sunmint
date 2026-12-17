@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-16T16:33:14.432814Z",
+  "generated_at": "2026-12-17T04:54:50.595239Z",
   "features": [
     {
       "type": "Feature",
@@ -1100,7 +1100,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011017_138.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_8",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1351,7 +1352,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011106_158.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_4",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1376,7 +1378,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011112_160.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_7",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1554,7 +1557,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011147_174.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_5",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1579,7 +1583,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011152_176.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_6",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1655,7 +1660,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011206_182.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_10",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1882,7 +1888,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011247_200.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_9",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -15815,6 +15822,81 @@
         "pk_hash": "pk-qkejKJJW3IAD",
         "program": "crf-anapu",
         "request_txid": "GqAKdDdSuZQO8KHVbU0+ROA31gJxWqfJFjhAeWmTObSJabo0INJoiIVocrapLuEeO4b9ouS6T9r539UWq3pe2vTN3P7qJOOkZ8bpCMULYOzSg0d5vvYCyzu/KyNbMRklCZcqBtFsbMOTsnd2q96xeP/vUFJ0p7P9tLskVBzkHci1a9yuTswzEP5FZ8YgpwIPLwkWhcpPjAgIE+0PgdFqYIlV7J0WZXgTTiuEn58pVuJDOAZJo+Ob0s4KMEO7MszIRP/zI95UBh+R7yd6z2WNtn3BnqoE6vJ7pg+NHutCgiFN5AIP6sr3t2HB192XDHPz1Y3qrZOSLZpPUOKXWfyv0w==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.57532,
+          -3.522742
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261217045250_075",
+        "species": "Cacao - Criolla",
+        "last_measured": "2026-12-17T04:52:50.000Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045250_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "http://127.0.0.1:8099/",
+        "pk_hash": "pk-JhWZLSOHgCGY",
+        "program": "",
+        "request_txid": "DAYwTllbd1FtPWzvjcU7TZFoRowHfrEAxBhtGJrV0/oCKrchm3jKMarN2jzPmXpc9aHrKfAQN79ulKzFK+qwHkMajnA+UWKs2fmuMzawx5drgxrko3icK7b02D8nzAPy9zC2o/08rjjm/XEI/8sP94AeOh3EckKai/8rjJBFJE8wSzsQQ8hkopTdWlsgWSHZhq42g0dhQD5Y9aJL8ZPb2QZzzuhWU0A7Vo6KsKkjYiA/FroNzzTyX7bIFDV2wo5jtHPeS7k1Lno5eq9mNdRFvn5jl4I3/fwEqPsADFAzYFmUBGKoGSsgqSTffLWuovmkISWT1Fk/i425oFHDv8P9OA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749705,
+          -3.522919
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261217045307_077",
+        "species": "Cacao - Criolla",
+        "last_measured": "2026-12-17T04:53:06.784Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045306_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "http://127.0.0.1:8099/",
+        "pk_hash": "pk-d_pkCNB57N3O",
+        "program": "",
+        "request_txid": "Ej47N+VHOYDWPG80HJmbonlCtNGUpxTxUm203HXd+qIwfLbpUqh+AxehCDa5cp40PqAUXkXpTGCijMRZrKxpwAwcyAp56NKHCZgORNsBlxRaJiFh4RictLuasAKqacHa2feN0RKRD6zddHmoWyzmWYaMcBM/FgHw3o6aiGxhCiEIFAuD/YvnwBr0vriGzcEF9bEcvONYS2a/DTG6i71D1GSWhlxUdTXzC9qHIP92PS172cpKXBBk8fn5xUtZ0OdViKqSVyTRS7y8+QCGiwE6DK708xwGj0rLCfeMw2udcVPiQ6t0MqQ82NnM7KB3KKcesyva9+dR5ten1Uyb7ZbHcA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.574659,
+          -3.522716
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261217045324_079",
+        "species": "Cacao - Criolla",
+        "last_measured": "2026-12-17T04:53:23.703Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045323_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "http://127.0.0.1:8099/",
+        "pk_hash": "pk-FvugsOWtWlJ5",
+        "program": "",
+        "request_txid": "HonVbjoaa7A7srbrZAaswpJlYcAmZaqqJrqba6RDCqM9ZwlVK1cUBqJziuSq3m6FjZUd1U++GIsUjQkAO8ZiDFzwBNCWWuilEQ5F85livV9kxBnIjEFKlFLe/SWnFF1q0xfoWfTyYpqexVSUAkOE8TET1Inu7hmJNOFh2z+Ic698BsQEgSgQv7UUZX5vSq4VXNRKf3bh8sehBrl9QCvXtQK+AJJ52/Vn9W5Vnzp5+jWXhzLFUuayJBeDkmCGBjeeUoIqzmDfRGcOWxFioBVaw4jTew7+knRuCqbmMiAtvnFs/Goj8pOPkHFBsINjgtidKytYLUpOM69hHvHNGh702Q==",
         "plot_assoc": "inside",
         "plot_dist_m": 0.0,
         "nearest_plot_id": "SC-P1"
