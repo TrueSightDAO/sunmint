@@ -6,7 +6,7 @@
     "plots_with_media": 16,
     "unattributed": 1096
   },
-  "generated_at": "2026-12-18T15:22:06Z",
+  "generated_at": "2026-12-19T14:41:35Z",
   "plots": {
     "B-06-108": {
       "counts": {
@@ -11901,7 +11901,7 @@
       "vivi-jesus-do-deus-itacare": "2026-11-29"
     },
     "manifests_repo": "TrueSightDAO/farm_media_manifests",
-    "plots_index_sha256": "18e524f59286e0b78f7f44a34b60b3dedf1b62088ecb142e0a27a26b2698c85f"
+    "plots_index_sha256": "16ef586780245f537090ab493a811998908dd44b48d9124bf400c5642c66bb74"
   },
   "unattributed": {
     "cepotx-office-altamira": [
