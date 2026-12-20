@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-20T11:27:22.295136Z",
+  "generated_at": "2026-12-20T22:12:25.835408Z",
   "features": [
     {
       "type": "Feature",
@@ -1132,7 +1132,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011024_140.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024_20261027_16",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1491,7 +1492,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011133_168.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2025_20261219_1",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -15908,6 +15910,381 @@
         "pk_hash": "pk-FvugsOWtWlJ5",
         "program": "",
         "request_txid": "HonVbjoaa7A7srbrZAaswpJlYcAmZaqqJrqba6RDCqM9ZwlVK1cUBqJziuSq3m6FjZUd1U++GIsUjQkAO8ZiDFzwBNCWWuilEQ5F85livV9kxBnIjEFKlFLe/SWnFF1q0xfoWfTyYpqexVSUAkOE8TET1Inu7hmJNOFh2z+Ic698BsQEgSgQv7UUZX5vSq4VXNRKf3bh8sehBrl9QCvXtQK+AJJ52/Vn9W5Vnzp5+jWXhzLFUuayJBeDkmCGBjeeUoIqzmDfRGcOWxFioBVaw4jTew7+knRuCqbmMiAtvnFs/Goj8pOPkHFBsINjgtidKytYLUpOM69hHvHNGh702Q==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220829_061",
+        "species": "Cacao - Criolla",
+        "last_measured": "2026-12-20T22:08:26.956Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190826_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "Y81Nu8zUZCovR6uy4d2apBBEqRtGMwIK8FeSBNXy9YDudjgr9sp9tjNgx5rXpbbUykWZMnwuEP12k1HUlsaUiYz0dykoGst7wO1/Y26fRX4vm8fkpMyKFijfB7cxUlwJ5ANwOkkb8nJrB9BqeeK6aKNj7k4PUWMiwfaKLfvMkDL+LHnXG5eWWJjvdyKUEvof3udNMZ0M8RAabwLvGjLbwbLFaMlxipGybkse5XDQqF3WJRcnGimxdze1G/UxA3A5f7zW0279Pgd4a6N+wl3LelvmEIiaY4AofRrJK/F0rIzXVMX8hZmx1J9i0zz2x+URt2Zq1BGXTYYQsGhR9yc9rw==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220848_063",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:08:46.515Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190846_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "XFgcHTlhMBFDfVNr3/qlOhsNqUFAO8bsvCxeZh2Kcx+zuTqBDZQhDFlxZKDS8bC0uPXgjfARCpQckH+FUlgOfWPNpDx5IDDNbLto1XNQrpruqteJhRCk82C/6krPLDLsJHJIQ4JNL9HCJhMcFBF0Fcm5mf8KE2JhwSre5vOfmRV4UCNNCC7Wp+XnlJk9pkDcRmmWT6OzSWdJfRYOMv/hg+rbmfkvAEsdw5acq2Fy8txz3w59jw1woaZ2TlNwrzUhQMu+XQ3t4sS4MOPxsRSHnLGd7OOWcEPgatDaYR4ZHic/2asMzGukreMzP3k8y7ru4As/ka5bjY1BQDxwJf+7WA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220901_065",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:08:59.419Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190859_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "EhcM5g5ympL7fWRqz+jt8WgDworRR6R359TITGWC6+IBq5rBD4lv4aK5dVtdga8ij+V+P2hPUmBqF26lvupryIS0Uc2hdd4QWn2fkdxvOmPKWdqrsAMA8gKtXJsSasU6rkaQY3s6S9NvwvHhpGsMWhJot+EbWt/eeftg/sXNVVMYLBqsw4QWAWki+UhGsQtWrS/3RDioUh9NwVio5MFE+XHthflGH2SZ5vkwuQPtuoTKI5uFNSmMOmy9NX2et/J0ujmhnsmHOLu+0UXnRc77ic32nJFmFgiS8CA+t9OZ4ZFRzUfRWN+Q0wQwOBVBy5aN33Gn5ZtIjnaaLb99r8YO7w==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220916_067",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:09:14.093Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190914_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "aHTEaBo953CoWEXErE5+Ie5E2GWYunK/UxF0FVvuRC7MiE2TBMUX5fQqh5BhlfsjFNydjlQ9vHYU34xVHqLsZN8lgdKxzgWflwmyCg3CDmJY6VsILYW2FvEFGQ70V08J43G3lHyHgMpkAeKXkz1wzZXf5W4GUsl2rz9U7x7QAHscEH6piqPeF2dBvUm7aTqBkydRM0ZJkSYwNb7hiYw2UvtFmfbB5d5NnHM2uoWz4ugNiYkJaHgwarplIZKfy+rr1f0w4VCEO27rPW2luE0Wu30fJdxrv9aQEj0FE2LjvzsT5VogAlb6AfqCxFRbjbFAx+bt7oSrf7iorWapXXgSWQ==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220924_069",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:09:22.934Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190922_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "uL46zlMrhin18vO2EZHkX7VXPfBpLeXFCVkRH49zaYNkSmpFLeYeV45NjHHj508QM0+J5p57DYTOKZNYNTIogKbUjGySF6EUrQGpS2p5xdFqazu6NA1jNroRiFe1tZ6TUFXJUcbz0ba5KParOYVUWpBwSVAAZl0A4lcYaerpFO4XmRB0YgO/wEO8cnGaX5B3hnErsdlmKv5R34z8xJOuj+PwgQXNnJ0Crfr4P/x1C6W8wsmmWxn6X68K5shmTh6xtwkdPiM6DVxVXWLHbnoNLTHThbWbeKVnOGRkQBCO091hZ4tfYDOkyvIrP5M1j2F/WOII2Uix04b/fF1ix1/Y0A==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220937_071",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:09:36.416Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190936_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "JR2XDEgA5J8Ai6ENdyk3HR/plraDGvC5LMSMZZi3uL0Zp1JGpWQdeAY//mc/sNT8VUHOigzjzYrdCHtuHJuwWRuOcJSU6g5ZYhvmxx/NlnVG+klYRo8Ofl+GrtC6MQ+ZAfXaXVYZCviKAExRzeZvQlH+l9hCt45fjawLAkWgXlrAlm5CRBbrNQJqV9TuDKMD15rmANwfN40nSXItQiE+1h4FoakoXh+4uljFKouVQA8VliPeqnYW6KM8wAp6A505jkgynhUfiR+yboNiHDK+gcbevn3OuWjVFtoPxEPJWFtK6yetERnxc2F1GtE8Le6XJT16X+Cwyi/K/KP1+v7ftA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220220947_073",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:09:46.056Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190946_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "UBkVPrGlN48cJhDKRTzVkAp99n1i0lxNVI20NbOdviUKnup6OSAgvyhOi4GH3iSvl9yGaLBCA+ZnP5gxj67oztBzSdz9lC+M+sR5qU4pVK9fAzrFYrwXLWtqs+j6pShnj4+NuoQVfYJXrYi07HoMtXBaza0+LG/CFZH0/WcWWV216OfiQ/IzrZ1+YELKM7yiAF4ofki71htq29QSB4AwW/PGKMcnirSdb3s/0iUf62ZrPdZ9IPQj1aGkNHIDbeOzTYtq040brNmSgwG7L6y/B6hh9CRSmRe0aOH9HFGu0s7j1r9QNZIpvU413IOOo4oUpFntXMZmMxlazQe9GUdIRA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221004_075",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:09:56.665Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220190956_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "P4A+UvKNZ7ViaCrNjQVkxDs24mlytgwSVCmpaU0MIqJZS0iMrSg/pxslMxHp9vbcET/1ES7uIvvw5jp5/CusnE0EstPFSM3RqHsKz/x80o8Yxy+u06rmyK2WeXH3QeNWzDEJLO/yFc3Km+w0m+8R2c1SYvq4GnqoMXHjfDPJMkpDmnkBwoy42o1zo47GBEgParwxdgN43CTgNwS3c9qXpvhY68mbcmdo8bdGBM0UWbgrV4Lmcx9WUJ5wKpliQwY3Ndd0DD2m2BOWJgntYxAeKQuaS7xA6DKyz6xbfJm/l8TNIHMT9GOt6GkN2DNjIY6TER8LE+Ag3tYPKMPosJAeVw==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221015_079",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:10:06.323Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191006_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "TgI1bGTeGNrElV5zhIz1MJnTktDUu6oBbloGY8+9qHTeBGpRrEhR/FSXG13GRAgsQei146iop8Oi33kfH5vUBkhyDtBPFiFTp1Em8OYwDCRFU/m8X3g829hhfiYt9420qgrLo/u7OoMWZ4gGJ8mAIzY8BfvEOKkrzWF7FwivdAa79eV2PF2wRhorXNJMR2u5Ft4+t++GzyH6a64/rWg09+QnlUsv2RB38unE+l3EW19tW9BJxyJRJU4eTZFfyj3U3/UVwtV3IhoeUoQuim6nHeSioT7nJU3xdSwJZ8krpkvc+IFyonMxZwdKphDkwAdbmNihA96O2LolMMHV7jon9w==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221026_081",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:10:24.659Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191024_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "jt4StoIDnIxSfXQsX7KfnrX1lMzPZZJ6mvoiFem9Js8HGkH/JoxERzQCrHFiq5vKBkdL8m/el59ghcjWEMbHfcGGzDwo90a9TAA4BZ09Ns3AxBbGW+v1rC1B4dMu29lFaPpCBxsaq0TtWnI+5hUgTMBEiu+n3t/FLOjlkpe911X791bg0V+by/es7YhhotNQ5lqJzd6GOwaS/x5jelrMTgsTHylIqEKBotXlYLA+oEJj4KEtjTdPj12VNkZGbcK2PEAnFUq3dXe5CP++fT5d3sr4HS3KZFHCuZStE0gf5IaPESpYsWv9I831gMV8r49z3uu2TrzX3UBeedDEYdWiHA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221035_083",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:10:33.405Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191033_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "j1tUz8I6g8ZXsG8SpiP9Rme9tTnOQuPIlhDgickd+foowMGLptmWWwGeMtWB8fBKt/0KNgSHlhh0//rPzyRYgh4lX5pKUzwYtVTeOnCBUvi6AdIII1Ux7cp/bN6jx2f/o+wfsA0WxvseZAEaQYWatzAEl1tJ310zDW3gRUQmdkW17XOd1tFfo8uDX2okcAOgDY5haHBvSqd0mQy+/jjTgkPAXywMY8x2tEKrn391E22azgtV9YzEUU3cvRZMhJr+m9nH6abDvP51owHjld6dU028uCSYHbq4Xr2stwD1YFC6r1MHRfVcQNk12srJxKoZvAUzWMHHMxy70Hi0TF0DCQ==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221103_085",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:11:02.332Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191102_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "sdGB103QMnseDYYtwV3+iOaDHzhy4EDZGDAiOmmrk3Bsym9rDq54bAq554toMpS8mucX7Oa9PkxALtgRSFiSj3XqKSjh8SOQto8olre8PNyZUXdfFBA7cT/YqXRAvpTRDTQx9yOjTKJRrsS3Mk32alM9vFpNXNA7vxyN1Y48Z9wC9YsOSPk5DMU1EnFW45IGFGV7hsLgLzYt+ShpT6+djI8BNb/jbYGTiWlJ4Pl2Hi85a+ivRRQFqVYlWCshMN51jAwuerjBpkwBcWssjkX+1XJFkvtSASp5IQ8mVmTfPTI/VJV40kdhFAYmhnT+nZYqHBigo37yKQH9lvRHxtZvYg==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221114_087",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:11:13.296Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191113_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "hVFqcaiwDhJi4PVpItJvS8aMMnNLpYQkWqQr8WhKA2mTsWqDmhDlncNRoNPMq1iB88RtsbkbAo1ra70DGia1hTT+NCEW9vvuapr72VasraAqmI91pEkOq1bbDqXMd1V0oDEuGlj2gRxaFNke46TZGizSJWiWmOJ8Ba4xaGeUDFgycGLsPpOBQU2OmLfuoF4UIpBrSFKCTbyYPbHbTGWmnMHk8Y4uL/HTKebrQdsliUqxTmcmaCYevTQyM7oCGV4kQ/eCaInMyfvmmeKXq8rx1KItt7SJasP57VvB2TBSjHaV9YQDAfq84cy43txggfrnwSY/o2heEF4+QKQpZ7FllA==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221126_089",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:11:24.907Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191124_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "N1zoV3pOL9SRP+cGSTR/RIFlXYivagrXp+7quUwrda04jwqKE8KOZxLjlHqlpoSFYAxcFyVXYwVQrEWSeTE7ERifoeydm9+dagc/6WafNkjP+OOD/ELDhXMOOLxyWv8zTpiudlGluaEzRzbS7Dg0IgbNgihpu+3ExG6695E3IHPkuUH2I5BenMZRRg4evuInxO7vmS0Pf45ZvEqE+x6V8pTZGmOJFNNhAdzfLA/Xt6K2/cGI6YUvi66H5xs5BY8eQRx/bMxEXftS6D9Oav/Ht4woZX4ZjqzzHhgZGBXtkaSrre9Vo8d+rq8G1ZojCBhDjN5aWVmIotLxpjJeUkHatQ==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749695,
+          -3.5229204
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20261220221137_091",
+        "species": "Cacao - Forestero",
+        "last_measured": "2026-12-20T22:11:35.844Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261220191135_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "jnrwX3N2DuWVFjNjrHWSs6naUl4nnhOkDHk4GCjbdAuFRlSN/R84bl5PkUCkGBAMIv/lL8xjNVH9wnG0i/Kmykeui2Mi4A01FTWon9YXKJz8LSS3M2IZhDE5IwJsvsFDHFtfJjhh2DtmSmh0MpY1Mvoy54XwSMHUWajE4kDw3oewpqhQh2pzVpYab0hssf0lO8Y/zkOnxYoQwWLhG55pg5FEg8ylzEYHauxQO1ow7al7V0N8Z7c3z+KsJRB3DJBOPjS4quJbs+mkgU4XqZ7dntmz4IvF5mSmX41862xxWJxVCd3u0BS55o09OwX6On3byslAKgxbslmMH/Js+XWGaw==",
         "plot_assoc": "inside",
         "plot_dist_m": 0.0,
         "nearest_plot_id": "SC-P1"
