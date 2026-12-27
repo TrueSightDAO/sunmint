@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-26T12:13:09.483287Z",
+  "generated_at": "2026-12-27T12:27:26.870304Z",
   "features": [
     {
       "type": "Feature",
@@ -504,7 +504,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010229_064.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2024PAULO_20251067",
         "plot_id": "V-06-29",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -1030,7 +1031,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010958_132.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2025_20261025_4",
         "plot_id": "V-06-29-reforestation_20260907_plot_1",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
@@ -2464,7 +2466,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-07T12:00:00-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011424_244.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2025_20261025_5",
         "plot_id": "V-06-29",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-MuEevuZ_mnN1",
