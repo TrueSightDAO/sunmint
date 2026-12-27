@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:35:50.302229+00:00",
+  "generated_at": "2026-12-27T13:48:58.536345+00:00",
   "source": "earth-search.aws.element84.com Sentinel-2 L2A (anonymous)",
   "cloud_max": 20.0,
   "archive_floor": "2015-06-23",
@@ -11,6 +11,14 @@
       },
       "trees": 1,
       "scenes": [
+        {
+          "id": "S2A_22JGQ_20261226_1_L2A",
+          "date": "2026-12-26",
+          "cloud_cover": 0.83,
+          "file": "20261226.jpg",
+          "bytes": 23174,
+          "asset_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/22/J/GQ/2026/12/S2A_22JGQ_20261226_1_L2A/preview.jpg"
+        },
         {
           "id": "S2B_22JGQ_20261020_0_L2A",
           "date": "2026-10-20",
@@ -34,14 +42,6 @@
           "file": "20260917_2.jpg",
           "bytes": 24096,
           "asset_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/22/J/GQ/2026/9/S2A_22JGQ_20260917_1_L2A/preview.jpg"
-        },
-        {
-          "id": "S2C_22JGQ_20260915_0_L2A",
-          "date": "2026-09-15",
-          "cloud_cover": 59.253,
-          "file": "20260915_4.jpg",
-          "bytes": 31273,
-          "asset_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/22/J/GQ/2026/9/S2C_22JGQ_20260915_0_L2A/preview.jpg"
         }
       ]
     },
