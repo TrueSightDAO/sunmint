@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-27T22:24:27.838944Z",
+  "generated_at": "2026-12-28T00:26:40.370340Z",
   "features": [
     {
       "type": "Feature",
@@ -2946,7 +2946,8 @@
         "species": "Cacau - Hybrid",
         "last_measured": "2026-09-09T12:03:43-03:00",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260909120343_9984b3cb.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "2025_20261025_14",
         "plot_id": "CR-PA-P2",
         "submission_source": "autopilot-sophia",
         "pk_hash": "pk-JO8Ojv5JKf41",
