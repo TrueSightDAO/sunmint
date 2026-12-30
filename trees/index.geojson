@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-30T13:29:23.156935Z",
+  "generated_at": "2026-12-30T15:51:14.635776Z",
   "features": [
     {
       "type": "Feature",
@@ -3224,7 +3224,8 @@
         "species": "Cacao - Criolla",
         "last_measured": "2026-09-24T00:31:02.776Z",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260923213102_MIIBIjANBgkqhkiG9w0B.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "pk-UnHl7lBpTBlH",
         "plot_id": "SC-P1",
         "submission_source": "https://cfr.truesight.me/",
         "pk_hash": "pk-qkejKJJW3IAD",
