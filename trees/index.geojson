@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-30T16:14:08.511811Z",
+  "generated_at": "2026-12-30T16:14:53.674658Z",
   "features": [
     {
       "type": "Feature",
@@ -5711,7 +5711,8 @@
         "species": "Cacao - Forestero",
         "last_measured": "2026-10-12T11:55:28.157Z",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261012085528_MIIBIjANBgkqhkiG9w0B.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "pk-h5qizrAWl76c",
         "plot_id": "SC-P1",
         "submission_source": "https://cfr.truesight.me/",
         "pk_hash": "pk-qkejKJJW3IAD",
@@ -5736,7 +5737,8 @@
         "species": "Cacao - Forestero",
         "last_measured": "2026-10-12T12:03:47.633Z",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261012090347_MIIBIjANBgkqhkiG9w0B.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "pk-P3nkiL4k81h3",
         "plot_id": "SC-P1",
         "submission_source": "https://cfr.truesight.me/",
         "pk_hash": "pk-qkejKJJW3IAD",
@@ -5761,7 +5763,8 @@
         "species": "Cacao - Forestero",
         "last_measured": "2026-10-12T12:03:59.009Z",
         "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261012090359_MIIBIjANBgkqhkiG9w0B.jpg",
-        "status": "NEW",
+        "status": "LINKED",
+        "qr_code": "pk-Lzs3a8k_5iMI",
         "plot_id": "SC-P1",
         "submission_source": "https://cfr.truesight.me/",
         "pk_hash": "pk-qkejKJJW3IAD",
