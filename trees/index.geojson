@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2027-01-02T02:37:19.473736Z",
+  "generated_at": "2027-01-02T02:38:35.768531Z",
   "features": [
     {
       "type": "Feature",
@@ -19582,6 +19582,31 @@
         "pk_hash": "pk-qkejKJJW3IAD",
         "program": "crf-anapu",
         "request_txid": "e0F+XjoQcHUcl7LfWuCbzrwYdGd7hxNZC6ImPoRJAcUEiNuWLk8P9dvahBn/0FqA/zhSX6jEcD7Iqia94n3+Ym3nyIfmAU4SsGfpeFvDOBG8T6Rv7nx7+FeLmX423bqf7kAeC+0ODftreMKYPF8smGr8hMpaeV395gefDbXJMBHWE65mBjVWpcH1kGD2YAeplFryPrEdLNDD0tJaZmerMkPSD7aTBhW4+TTIFnfNdxxtKZ5Fy9WnN8mxqnb/2dgDa0OIaqUkrQz+RtngF3NJyRYqhN0ajpHJVHd/HHy3PNUF4+NhCHgqFcuxBEcYZlIwCM2sDCUi9am8K0yrXp5J7g==",
+        "plot_assoc": "inside",
+        "plot_dist_m": 0.0,
+        "nearest_plot_id": "SC-P1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.5749705,
+          -3.5229195
+        ]
+      },
+      "properties": {
+        "tree_id": "Edgar_20270102023619_254",
+        "species": "Cacao - Forestero",
+        "last_measured": "2027-01-02T02:27:01.604Z",
+        "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20270101232701_MIIBIjANBgkqhkiG9w0B.jpg",
+        "status": "NEW",
+        "plot_id": "SC-P1",
+        "submission_source": "https://cfr.truesight.me/",
+        "pk_hash": "pk-qkejKJJW3IAD",
+        "program": "crf-anapu",
+        "request_txid": "sHJXoMX1jQ71TusngujmfS7cuDXAQ8/rMPZLqolVQuu03hqTsFz1tLLYXQCkK9yaZj6OuGOA/merpo3gbP64/ZnNUSmh2bFxJ+UHfB/jSz42vMHn+ENFS4nsTcFiFQQKwxy4LpOv9SpHBrg5vTjQrD7yz8q7ilgGXu5KV5CdgPHi0tSXMAdEZfFHmqX27JeZE/nLLPje3ajFIyirHeadpI6clxsyOEq2tQsuuFvmS0nxWIr7ozZYeQGCASEzHKclgB00y8F/0WvlZRgIjypEe5rgT3vRxiSU4rdXDMi4sE8Fd+aVnNAlSZ6uTL0HYTMPHbEkQUNFU/eJdiHJSWp5dA==",
         "plot_assoc": "inside",
         "plot_dist_m": 0.0,
         "nearest_plot_id": "SC-P1"
